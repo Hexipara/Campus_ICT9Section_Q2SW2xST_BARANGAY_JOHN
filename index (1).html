@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q2 Seatwork 2 - OBMC Enroll Now</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { font-family: Verdana, sans-serif; }
+    .navbar, .btn-obmc { background-color: #0d3b8c; }
+    .btn-obmc, .btn-obmc:hover { color: #fff; }
+    .btn-obmc:hover { background-color: #092a66; }
+    h1, h2 { color: #0d3b8c; }
+    section { scroll-margin-top: 70px; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#home">O.B. Montessori Center</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#enroll">Enroll</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="bg-light py-5 text-center">
+    <div class="container">
+      <h1>OBMC Enroll Now</h1>
+      <p class="lead">Operation Brotherhood Montessori Center: a progressive, co-educational Pre-K to 12 school in the Philippines.</p>
+      <a href="#enroll" class="btn btn-obmc">Enroll now</a>
+    </div>
+  </section>
+
+  <section id="about" class="container mt-4">
+    <h2>About OBMC</h2>
+    <p>Dr. Preciosa S. Soliven opened the first O.B. Montessori school in Manila in 1966. OBMC follows the method of Dr. Maria Montessori and nurtures each child to become a self-developing and productive individual.</p>
+    <h2>Campuses</h2>
+    <div class="row">
+      <div class="col-6 col-md mb-2"><div class="bg-light shadow rounded p-3 text-center">Greenhills</div></div>
+      <div class="col-6 col-md mb-2"><div class="bg-light shadow rounded p-3 text-center">Angeles</div></div>
+      <div class="col-6 col-md mb-2"><div class="bg-light shadow rounded p-3 text-center">Fairview</div></div>
+      <div class="col-6 col-md mb-2"><div class="bg-light shadow rounded p-3 text-center">Las Pi&ntilde;as</div></div>
+      <div class="col-6 col-md mb-2"><div class="bg-light shadow rounded p-3 text-center">Sta. Ana</div></div>
+    </div>
+  </section>
+
+  <section id="programs" class="container mt-4">
+    <h2>Programs Offered</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead class="table-primary">
+          <tr><th>Program</th><th>Ages</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Casa</td><td>3&ndash;5</td></tr>
+          <tr><td>Primary Grade School</td><td>6&ndash;8</td></tr>
+          <tr><td>Intermediate Grade School</td><td>9&ndash;12</td></tr>
+          <tr><td>Junior High School</td><td>13&ndash;16</td></tr>
+          <tr><td>Senior High School</td><td>17&ndash;18</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="enroll" class="container mt-4 mb-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6 bg-light shadow rounded p-4">
+        <h2>Enrollment Form</h2>
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Student&rsquo;s full name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Parent or guardian email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="contact" class="form-label">Contact number</label>
+            <input type="tel" class="form-control" id="contact" required>
+          </div>
+          <div class="mb-3">
+            <label for="program" class="form-label">Program</label>
+            <select class="form-control" id="program" required>
+              <option value="">Select a program</option>
+              <option>Casa</option>
+              <option>Primary Grade School</option>
+              <option>Intermediate Grade School</option>
+              <option>Junior High School</option>
+              <option>Senior High School</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="campus" class="form-label">Campus</label>
+            <select class="form-control" id="campus" required>
+              <option value="">Select a campus</option>
+              <option>Greenhills</option>
+              <option>Angeles</option>
+              <option>Fairview</option>
+              <option>Las Pi&ntilde;as</option>
+              <option>Sta. Ana</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-obmc w-100">Submit enrollment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-light text-center py-3">
+    <p class="mb-0">&copy; 2026 O.B. Montessori Center (student project)</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
